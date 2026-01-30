@@ -1,0 +1,104 @@
+{
+    "productos": [
+        {
+        "category": "BURGERS",
+        "title": "Classic Cheese Delight",
+        "price": "$9.50",
+        "description": "Jugosa carne de res 100% Angus, queso cheddar fundido y nuestra salsa secreta.",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400",
+        "imageDescription": "Hamburguesa clásica con queso y lechuga fresca"
+    },
+    {
+        "category": "SIDES",
+        "title": "Rustic Garlic Fries",
+        "price": "$4.25",
+        "description": "Papas cortadas a mano con un toque de ajo, perejil y sal marina del Himalaya.",
+        "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400",
+        "imageDescription": "Papas fritas crujientes con ajo y hierbas"
+    },
+    {
+        "category": "DRINKS",
+        "title": "Tropical Sunrise Juice",
+        "price": "$3.75",
+        "description": "Mezcla refrescante de naranja, piña y un toque de granadina natural.",
+        "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400",
+        "imageDescription": "Vaso de jugo tropical con hielo y decoración"
+    },
+    {
+        "category": "PIZZA",
+        "title": "Pepperoni Extreme",
+        "price": "$14.99",
+        "description": "Base crujiente, salsa de tomate italiana y doble ración de pepperoni premium.",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400",
+        "imageDescription": "Pizza de pepperoni con queso estirándose"
+    },
+    {
+        "category": "BURGERS",
+        "title": "The Smoky BBQ",
+        "price": "$11.20",
+        "description": "Aros de cebolla crujientes, tocino ahumado y salsa BBQ artesanal.",
+        "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=400",
+        "imageDescription": "Hamburguesa alta con tocino y aros de cebolla"
+    },
+    {
+        "category": "DESSERTS",
+        "title": "Choco-Fudge Donut",
+        "price": "$2.99",
+        "description": "Dona glaseada con chocolate oscuro y trozos de avellana tostada.",
+        "image": "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400",
+        "imageDescription": "Dona bañada en chocolate"
+    },
+    {
+        "category": "DESSERTS",
+        "title": "Choco-Fudge Donut",
+        "price": "$2.99",
+        "description": "Dona glaseada con chocolate oscuro y trozos de avellana tostada.",
+        "image": "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400",
+        "imageDescription": "Dona bañada en chocolate"
+    }
+    ],
+    "users": [
+        {
+        "id": 1,
+        "fullName": "Admin Master",
+        "email": "admin@restorapp.com",
+        "password": "admin123",
+        "role": "admin"
+    },
+    {
+        "id": 2,
+        "fullName": "Alex Student",
+        "email": "alex.dev@university.edu",
+        "password": "password456",
+        "role": "user"
+    },
+    {
+        "id": 3,
+        "fullName": "Maria García",
+        "email": "m.garcia@mail.com",
+        "password": "maria2024",
+        "role": "user"
+    },
+    {
+        "id": 4,
+        "fullName": "Carlos Chef",
+        "email": "carlos.kitchen@restorapp.com",
+        "password": "chef789",
+        "role": "staff"
+    },
+    {
+        "id": 5,
+        "fullName": "Lucía Martínez",
+        "email": "lucia.mtz@provider.com",
+        "password": "securePass1",
+        "role": "user"
+    },
+    {
+        "id": 6,
+        "fullName": "Soporte Técnico",
+        "email": "support@restorapp.com",
+        "password": "rootAdmin!",
+        "role": "admin"
+    }
+    ]
+}
